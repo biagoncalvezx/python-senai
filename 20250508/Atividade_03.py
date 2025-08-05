@@ -1,0 +1,8 @@
+nome = str("bia")
+idade = int(16)
+estuda = bool(True)
+real = float(7.77)
+print(nome, end=', ')
+print(idade, end=', ')
+print(estuda, end=', ')
+print(real, end='.')

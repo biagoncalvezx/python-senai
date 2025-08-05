@@ -1,0 +1,5 @@
+nome = str("bia")
+idade = int(16)
+estuda = bool(True)
+real = float(7.77)
+print(f"meu nome é: {nome} minha idade é: {idade} sou estudante? {estuda} minha média é: {real}")
